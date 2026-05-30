@@ -1,0 +1,1 @@
+{"name":"schema-diff-tool","version":"1.0.0","main":"index.js","bin":{"schema-diff":"./index.js"},"license":"CC0-1.0"}
